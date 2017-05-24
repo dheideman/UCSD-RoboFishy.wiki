@@ -7,3 +7,10 @@ BNO055 IMU Wiring Diagram
 DS18B20 Temperature Sensor Wiring Diagram
 ------
 ![DS18B20 Temperature Sensor Wiring Diagram](https://pimylifeup.com/wp-content/uploads/2016/03/Raspberry-Pi-Temperature-Sensor-Diagram-v2.png)
+
+BlueRobotics Bar30 Pressure Sensor
+------
+Green: SCL (3.3V logic)
+White: SDA (3.3V logic)
+Red: +2.5-5.5V
+Black: Ground
