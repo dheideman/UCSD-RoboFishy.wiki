@@ -47,10 +47,10 @@ Reboot the Raspi:
 
 sudo reboot
 Load the necessary modules:
-
+```
 sudo modprobe w1-gpio
 sudo modprobe w1-thermo
-
+```
 For further assistance and information about setting up this temperature sensor, reference the following:
 https://pimylifeup.com/raspberry-pi-temperature-sensor/
 
