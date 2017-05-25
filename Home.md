@@ -27,10 +27,33 @@ PCA9685 PWM Driver Board Wiring Diagram
 ------
 ![PCA9685 PWM Driver Board Wiring Diagram](https://az835927.vo.msecnd.net/sites/iot/Resources/images/arduino_wiring/dcmotor.png)
 
+After the WiringPi detailed above is installed, you can communicate with the PCA9685 PWM Driver Board simply using code from the following GitHub:
+https://github.com/Reinbert/pca9685
+
+Simply clone the above GitHub, and follow instructions in the ReadMe file to install the libraries.
+
 
 DS18B20 Temperature Sensor Wiring Diagram
 ------
 ![DS18B20 Temperature Sensor Wiring Diagram](https://pimylifeup.com/wp-content/uploads/2016/03/Raspberry-Pi-Temperature-Sensor-Diagram-v2.png)
+
+For setup of the Tempurature Sensor:
+Open up the boot config file: ``' sudo nano /boot/config.txt '''
+
+At the bottom of this file, insert the following line:
+
+dtoverlay=w1-gpio
+Reboot the Raspi:
+
+sudo reboot
+Load the necessary modules:
+
+sudo modprobe w1-gpio
+sudo modprobe w1-thermo
+
+For further assistance and information about setting up this temperature sensor, reference the following:
+https://pimylifeup.com/raspberry-pi-temperature-sensor/
+
 
 BlueRobotics Bar30 Pressure Sensor
 ------
@@ -38,3 +61,6 @@ Green: SCL (3.3V logic)
 White: SDA (3.3V logic)
 Red: +2.5-5.5V
 Black: Ground
+
+For this component, use the following GitHub for setup and installation:
+https://github.com/adafruit/Adafruit_Python_BMP
