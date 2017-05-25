@@ -16,6 +16,7 @@ Disable bluetooth channel to enable UART connection
 ```
 sudo nano /boot/config.txt
 ```
+
 At the bottom of this file, insert the following lines and comment out dtoverlay=dwc2:
 ```
 dtoverlay=pi3-disable-bt
@@ -39,7 +40,9 @@ DS18B20 Temperature Sensor Wiring Diagram
 
 For setup of the Tempurature Sensor:
 Open up the boot config file: 
-``` sudo nano /boot/config.txt '''
+``` 
+sudo nano /boot/config.txt 
+```
 
 At the bottom of this file, insert the following line:
 ```
