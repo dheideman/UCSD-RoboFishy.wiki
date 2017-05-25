@@ -13,14 +13,14 @@ https://learn.adafruit.com/bno055-absolute-orientation-sensor-with-raspberry-pi-
 for configuring the RasPi. (Note: For Raspi 3, the Adafruit documentation is incorrect, and where you see "ttyAMA0", it should be replaced with "ttyS0".) You may also need to disable bluetooth, which can be done with the following:
 
 Disable bluetooth channel to enable UART connection
-
+```
 sudo nano /boot/config.txt
-
+```
 At the bottom of this file, insert the following lines and comment out dtoverlay=dwc2:
-
+```
 dtoverlay=pi3-disable-bt
 enable_uart=1
-
+```
 
 
 PCA9685 PWM Driver Board Wiring Diagram
