@@ -1,5 +1,9 @@
 Welcome to the UCSD-RoboFishy wiki!
 
+In order to use many of the features used in this project, first download and install the WiringPi library from the following link:
+http://wiringpi.com/download-and-install/
+ 
+
 BNO055 IMU Wiring Diagram
 ------
 ![BNO055 IMU Wiring Diagram](https://cdn-learn.adafruit.com/assets/assets/000/026/600/medium800/sensors_raspberry_pi_bb.png?1437165275)
