@@ -38,19 +38,21 @@ DS18B20 Temperature Sensor Wiring Diagram
 ------
 ![DS18B20 Temperature Sensor Wiring Diagram](https://pimylifeup.com/wp-content/uploads/2016/03/Raspberry-Pi-Temperature-Sensor-Diagram-v2.png)
 
-For setup of the Tempurature Sensor:
-Open up the boot config file: 
+For setup of the Tempurature Sensor:  
+Open up the boot config file:   
 ``` 
 sudo nano /boot/config.txt 
 ```
 
-At the bottom of this file, insert the following line:
+At the bottom of this file, insert the following line:  
 ```
 dtoverlay=w1-gpio
 ```
-Reboot the Raspi:
 
-sudo reboot
+Reboot the Raspi:  
+
+sudo reboot  
+
 Load the necessary modules:
 ```
 sudo modprobe w1-gpio
