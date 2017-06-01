@@ -50,8 +50,9 @@ dtoverlay=w1-gpio
 ```
 
 Reboot the Raspi:  
-
+```
 sudo reboot  
+```
 
 Load the necessary modules:
 ```
