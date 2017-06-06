@@ -37,14 +37,13 @@ Simply clone the above GitHub, and follow instructions in the ReadMe file to ins
 DS18B20 Temperature Sensor Wiring Diagram
 ------
 ![DS18B20 Temperature Sensor Wiring Diagram](https://pimylifeup.com/wp-content/uploads/2016/03/Raspberry-Pi-Temperature-Sensor-Diagram-v2.png)
-
-For setup of the Tempurature Sensor:  
+ 
 Open up the boot config file:   
 ``` 
 sudo nano /boot/config.txt 
 ```
 
-At the bottom of this file, insert the following line:  
+At the bottom of this file, insert the following line to add OneWire support:  
 ```
 dtoverlay=w1-gpio
 ```
@@ -59,8 +58,10 @@ Load the necessary modules:
 sudo modprobe w1-gpio
 sudo modprobe w1-thermo
 ```
+The DS18B20 "1-wire" sensors can be connected in parallel, and all sensors should share the same pins, but you only need one ~4.7K-10K pull-up resistor for all of them from the data line to 3.3V.
+
 For further assistance and information about setting up this temperature sensor, reference the following:
-https://pimylifeup.com/raspberry-pi-temperature-sensor/
+https://learn.adafruit.com/adafruits-raspberry-pi-lesson-11-ds18b20-temperature-sensing/hardware
 
 
 BlueRobotics Bar30 Pressure Sensor
