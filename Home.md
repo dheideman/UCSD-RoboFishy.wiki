@@ -57,7 +57,12 @@ Load the necessary modules:
 ```
 sudo modprobe w1-gpio
 sudo modprobe w1-thermo
+cd /sys/bus/w1/devices
+ls
+cd 28-xxxx (change this to match whatever serial number pops up)
+cat w1_slave
 ```
+
 The DS18B20 "1-wire" sensors can be connected in parallel, and all sensors should share the same pins, but you only need one ~4.7K-10K pull-up resistor for all of them from the data line to 3.3V.
 
 For further assistance and information about setting up this temperature sensor, reference the following:
