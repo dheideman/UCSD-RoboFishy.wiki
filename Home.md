@@ -62,6 +62,7 @@ ls
 cd 28-xxxx (change this to match whatever serial number pops up)
 cat w1_slave
 ```
+If a YES is returned at the end of the first line, then the temperature will be read at the end of the second line, in 1/1000 deg C. 
 
 The DS18B20 "1-wire" sensors can be connected in parallel, and all sensors should share the same pins, but you only need one ~4.7K-10K pull-up resistor for all of them from the data line to 3.3V.
 
