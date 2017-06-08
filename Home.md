@@ -17,7 +17,7 @@ Disable bluetooth channel to enable UART connection
 sudo nano /boot/config.txt
 ```
 
-At the bottom of this file, insert the following lines and comment out dtoverlay=dwc2:
+At the bottom of this file, insert the following lines and comment out `dtoverlay=dwc2`:
 ```
 dtoverlay=pi3-disable-bt
 enable_uart=1
